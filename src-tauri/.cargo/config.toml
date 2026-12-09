@@ -1,0 +1,4 @@
+# Keep the PC usable while compiling: this machine has 12 cores and a full-width
+# build pegs all of them.
+[build]
+jobs = 4

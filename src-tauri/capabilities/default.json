@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Every Tab Boards window: the tab list, the edge handle and each board.",
+  "windows": ["main", "handle", "board-*"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-minimize"
+  ]
+}
